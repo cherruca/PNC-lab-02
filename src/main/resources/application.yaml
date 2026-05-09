@@ -1,0 +1,9 @@
+spring:
+  application:
+    name: laboratorio02
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/testito
+    password: ****
+    username: ****
+    driver-class-name: org.postgresql.Driver
