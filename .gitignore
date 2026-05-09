@@ -37,4 +37,16 @@ out/
 .vscode/
 
 ### configs ###
-/src/main/resources/application.yaml
+src/main/resources/application.yaml
+.env
+
+### Compiled class file ###
+*.class
+
+### Log files ###
+*.log
+
+### Package Files ###
+*.jar
+*.war
+*.ear
